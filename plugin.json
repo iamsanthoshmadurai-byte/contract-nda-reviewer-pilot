@@ -1,0 +1,18 @@
+{
+"name": "Contract & NDA Reviewer Pilot",
+"description": "First-pass NDA and contract clause triage against corporate legal playbook standards.",
+"version": "0.1.0",
+"developer": "Deepesh Kumar Jain",
+"category": "Legal",
+"visibility": "private",
+"skills": [
+{
+"name": "contract-reviewer",
+"file": "skills/contract-reviewer/SKILL.md",
+"description": "Use when reviewing an NDA or vendor contract against the Corporate NDA Playbook to flag deviations."
+}
+],
+"references": [
+"skills/contract-reviewer/references/Corporate_NDA_Playbook.md"
+]
+}
